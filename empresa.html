@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/buscador.js"></script>
+</head>
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="img/TurisGO.png" alt="TurisGO" width="200">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="empresa.html">Empresa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="historia.html">Historia</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+                <!-- Buscador -->
+                <form class="d-flex" role="search" id="searchForm">
+                    <input class="form-control me-2" type="search" id="searchInput" placeholder="Buscar en la página..." aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">
+                        <i class="bi bi-search"></i> Buscar
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    </header>
+    <!-- Sección de Marca -->
+    <section class="brand-section">
+        <div class="container">
+            <div class="logo-container">
+                <div class="logo-img-container">
+                    <img src="img/TurisGO.png" alt="TurisGO Logo" class="img-fluid">
+                <div class="slogan">"Tu aventura comienza con un GO"</div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="color-palette">
+                        <div class="color-item">
+                            <div class="color-box color-blue"></div>
+                            <div class="color-name">Azul TurisGO</div>
+                            <div>#2980b9</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-box color-green"></div>
+                            <div class="color-name">Verde Naturaleza</div>
+                            <div>#27ae60</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-8">
+                    <div class="meaning-section text-center p-5">
+                        <h2 class="meaning-title">Significado de nuestros colores</h2>
+                        <p class="lead">
+                            La paleta de colores de TurisGO fue cuidadosamente seleccionada para representar los valores y esencia de nuestra empresa.
+                        </p>
+                        <p>
+                            El <strong class="text-primary">azul</strong> representa confianza, seguridad y profesionalismo. Es el color del cielo y el mar, evocando la amplitud de destinos que ofrecemos y la serenidad que queremos transmitir en cada experiencia. Transmite la confiabilidad que nos caracteriza como empresa.
+                        </p>
+                        <p>
+                            El <strong class="text-success">verde</strong> refleja nuestro compromiso con el turismo sostenible y el respeto por la naturaleza, valores fundamentales en todas nuestras experiencias. Simboliza los destinos ecológicos, la aventura en la naturaleza y nuestro compromiso con la preservación del medio ambiente.
+                        </p>
+                        <p class="mt-4">
+                            Juntos, estos colores crean una identidad equilibrada que comunica perfectamente nuestra misión: ofrecer experiencias turísticas confiables, profesionales y en armonía con la naturaleza.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="values-section">
+        <div class="container">
+            <h2 class="text-center section-title mx-auto mb-5">Nuestros Valores</h2>
+            <div class="row g-4">
+                <!-- Valor 1 -->
+                <div class="col-md-4">
+                    <div class="value-card">
+                        <i class="bi bi-heart-fill value-icon"></i>
+                        <h3 class="value-title">Responsabilidad</h3>
+                        <p>Actuar de manera ética y comprometida con el desarrollo turístico sostenible</p>
+                    </div>
+                </div>
+                
+                <!-- Valor 2 -->
+                <div class="col-md-4">
+                    <div class="value-card">
+                        <i class="bi bi-arrow-repeat value-icon"></i>
+                        <h3 class="value-title">Innovación </h3>
+                        <p> Implementar soluciones tecnológicas que mejoren la experiencia turística</p>
+                    </div>
+                </div>
+                
+                <!-- Valor 3 -->
+                <div class="col-md-4">
+                    <div class="value-card">
+                        <i class="bi bi-shield-check value-icon"></i>
+                        <h3 class="value-title">Honestidad</h3>
+                        <p>Brindar información veraz y transparente sobre los destinos turísticos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Misión y Visión Section -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="row">
+                <!-- Misión -->
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div class="card h-100 p-4">
+                        <div class="card-body text-center">
+                            <h3 class="card-title mb-4">Nuestra Misión</h3>
+                            <p class="card-text">
+                                Convertirnos en la plataforma líder en promoción turística del estado, reconocida por su innovación, confiabilidad y compromiso con el desarrollo sostenible.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Visión -->
+                <div class="col-md-6">
+                    <div class="card h-100 p-4">
+                        <div class="card-body text-center">
+                            <h3 class="card-title mb-4">Nuestra Visión</h3>
+                            <p class="card-text">
+                                Ser la empresa líder en soluciones digitales para el sector turístico, reconocida por su capacidad de innovación, la calidad de sus servicios y su contribución al crecimiento económico sostenible de las comunidades locales, proyectando nuestros alcances a nivel nacional e internacional.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="custom-footer mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <p class="mb-0">TurisGO &copy; Tuxtla Gutiérrez - Chiapas</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+</body>
+</html>

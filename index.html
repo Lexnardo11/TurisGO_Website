@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TurisGO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/buscador.js"></script>
+</head>
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="img/TurisGO.png" alt="TurisGO" width="200">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="empresa.html">Empresa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="historia.html">Historia</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+                <!-- Buscador -->
+                <form class="d-flex" role="search" id="searchForm">
+                    <input class="form-control me-2" type="search" id="searchInput" placeholder="Buscar en la página..." aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">
+                        <i class="bi bi-search"></i> Buscar
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    </header>
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Bienvenidos a TurisGO</h1>
+            <p class="lead">¡Tu aventura comienza con un GO!</p>
+        </div>
+    </section>
+
+    <!-- Nosotros Section -->
+    <section class="container mb-2">
+        <div class="row justify-content-center" id="nosotros">
+            <div class="col-lg-10">
+                <h2 class="section-title">Nosotros</h2>
+                <p class="lead">
+                    TurisGO esta enfocada en impulsar el turismo mediante herramientas digitales innovadoras, esto para conectar a las personas con la riqueza cultural, histórica y natural de Chiapas, aprovechando la tecnología como puente entre los visitantes y la ciudad.
+                    Se especializa en el desarrollo de aplicaciones web  que buscan no solo informar, sino también crear experiencias inmersivas y accesibles para todos los usuarios.
+                </p>
+                <p>
+                    Tecnología aplicada al turismo (TravelTech), enfocada en el desarrollo de software y servicios digitales para la promoción de destinos turísticos.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- Sección de Servicios -->
+    <section class="services-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <h2 class="section-title">Nuestros Servicios</h2>
+                    <p class="lead mb-5">Descubre todo lo que podemos ofrecerte para hacer de tu viaje una experiencia inolvidable</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <!-- Card 1: Buscador de Sitios Turísticos -->
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="service-card card h-100">
+                        <div class="card-body text-center p-5">
+                            <i class="bi bi-search-heart service-icon"></i>
+                            <h3 class="card-title">Buscador de Sitios Turísticos</h3>
+                            <p class="card-text">
+                                Encuentra los destinos más increíbles de Chiapas y beyond con nuestro buscador inteligente. Filtra por tipo de experiencia, ubicación, dificultad y más.
+                            </p>
+                            <ul class="service-features text-start">
+                                <li>Búsqueda inteligente por categorías</li>
+                                <li>Información detallada de cada destino</li>
+                                <li>Imagenes de los destinos</li>
+                                <li>Sugerencias a tener en cuenta</li>
+                                <li>Información de reglamento</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Alojamientos Cercanos -->
+                <div class="col-lg-5">
+                    <div class="service-card card h-100">
+                        <div class="card-body text-center p-5">
+                            <i class="bi bi-house-heart service-icon"></i>
+                            <h3 class="card-title">Alojamientos Cercanos</h3>
+                            <p class="card-text">
+                                Encuentra el alojamiento perfecto cerca de tus destinos turísticos favoritos. Desde eco-lodges hasta hoteles de lujo, tenemos opciones para todos los gustos y presupuestos.
+                            </p>
+                            <ul class="service-features text-start">
+                                <li>Hoteles cerca de atracciones</li>
+                                <li>Calificacion de hoteles</li>
+                                <li>Galeria de fotos</li>
+                                <li>Precios de alojamiento</li>
+                                <li>Ubicacion con mapas interactivos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="destinations-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <h2 class="section-title">Nuestros Destinos Destacados</h2>
+                    <p class="lead mb-5">Descubre las maravillas naturales que Chiapas tiene para ofrecerte</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="carousel-container">
+                        <!-- Carrusel de Bootstrap -->
+                        <div id="destinosCarousel" class="carousel slide" data-bs-ride="carousel">
+                            <!-- Indicadores -->
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#destinosCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#destinosCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#destinosCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                            </div>
+                            
+                            <!-- Imágenes del carrusel -->
+                            <div class="carousel-inner">
+                                <!-- Cañón del Sumidero -->
+                                <div class="carousel-item active">
+                                    <img src="img/sumidero.jpg" class="carousel-image" alt="Cañon del Sumidero">
+                                    <div class="carousel-caption d-none d-md-block">
+                                        <h3>Cañón del Sumidero</h3>
+                                        <p>Una impresionante falla geológica con acantilados que se elevan hasta 1000 metros sobre el río Grijalva.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Grutas Arcotete -->
+                                <div class="carousel-item">
+                                    <!-- Reemplaza con tu imagen -->
+                                    <img src="img/arcotete.jpg" class="carousel-image" alt="Grutas El Arcotete">
+                                    <div class="carousel-caption d-none d-md-block">
+                                        <h3>Grutas Arcotete</h3>
+                                        <p>Sistema de cavernas con impresionantes formaciones calcáreas y ríos subterráneos en un entorno natural único.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Lagunas de Agua Azul -->
+                                <div class="carousel-item">
+                                    <!-- Reemplaza con tu imagen -->
+                                    <img src="img/lagunas.jpg" class="carousel-image" alt="Lagunas de Agua Azul">
+                                    <div class="carousel-caption d-none d-md-block">
+                                        <h3>Lagunas de Agua Azul</h3>
+                                        <p>Famosa por sus espectaculares cascadas y albercas naturales de color turquesa, un verdadero paraíso acuático.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Controles -->
+                            <button class="carousel-control-prev" type="button" data-bs-target="#destinosCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Anterior</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#destinosCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Siguiente</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="contact-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-5">Contáctanos</h2>
+                    
+                    <div class="row justify-content-center">
+                        <!-- Teléfono -->
+                        <div class="col-md-6 contact-info">
+                            <i class="bi bi-telephone-fill contact-icon"></i>
+                            <span>+52 961 123 4567</span>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="col-md-6 contact-info">
+                            <i class="bi bi-envelope-fill contact-icon"></i>
+                            <span>info@turisgo.com</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Redes Sociales -->
+                    <div class="mt-5">
+                        <h4 class="mb-4">Síguenos en redes sociales</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="custom-footer mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <p class="mb-0">TurisGO &copy; Tuxtla Gutiérrez - Chiapas</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+</body>
+</html>
